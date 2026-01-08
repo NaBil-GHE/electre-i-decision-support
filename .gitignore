@@ -5,17 +5,26 @@ nbbuild/
 dist/
 nbdist/
 .nb-gradle/
+build.xml~
+manifest.mf~
 
 # Class Files
 *.class
 
-# Package Files
-*.jar
+# Package Files (keep lib/ folder)
 *.war
 *.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# Log files
+*.log
 
 # Virtual machine crash logs
 hs_err_pid*
+replay_pid*
 
 # NetBeans Gradle plugin
 .nb-gradle-properties
@@ -23,7 +32,28 @@ hs_err_pid*
 # OS specific
 .DS_Store
 Thumbs.db
+desktop.ini
 
 # IDE
 *.iml
 .idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Compiled output
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Test reports
+test-results/
+test-reports/
