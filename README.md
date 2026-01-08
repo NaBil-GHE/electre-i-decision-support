@@ -34,7 +34,7 @@ ELECTRE I (ELimination Et Choix Traduisant la REalité) est une méthode d'aide 
 
 1. Cloner le repository :
 ```bash
-git clone https://github.com/votre-username/electre-i-decision-support.git
+git clone https://github.com/NaBil-GHE/electre-i-decision-support.git
 cd electre-i-decision-support
 ```
 
@@ -104,7 +104,7 @@ Ce projet est sous licence libre pour usage académique et éducatif.
 
 ## 🐛 Problèmes connus
 
-Rapporter les bugs via l'onglet [Issues](https://github.com/votre-username/electre-i-decision-support/issues)
+Rapporter les bugs via l'onglet [Issues](https://github.com/NaBil-GHE/electre-i-decision-support/issues)
 
 ---
 
