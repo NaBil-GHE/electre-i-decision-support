@@ -1,0 +1,29 @@
+# NetBeans specific
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Class Files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# Virtual machine crash logs
+hs_err_pid*
+
+# NetBeans Gradle plugin
+.nb-gradle-properties
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# IDE
+*.iml
+.idea/
